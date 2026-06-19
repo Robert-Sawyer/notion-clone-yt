@@ -5,7 +5,7 @@ export default function Home() {
     <div>
       <main>
           <h1>New Next JS App</h1>
-          <Button variant='destructive'>Click</Button>
+          <Button variant='default'>Click</Button>
       </main>
     </div>
   );
