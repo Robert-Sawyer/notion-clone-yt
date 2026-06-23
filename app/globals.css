@@ -125,6 +125,6 @@
     }
   html {
     @apply font-sans;
-      font-family: Calibri;
+      font-family: Calibri, sans-serif;
     }
 }
